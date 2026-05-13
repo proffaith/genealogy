@@ -1,0 +1,64 @@
+# Secrets ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# The app stores its API key here at runtime; if it ever lands in the
+# repo dir we don't want to commit it.
+config.json
+
+# Debug raw responses written when the LLM output fails to parse.
+.faith_chart_maker_*.json
+
+# Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller artifacts -------------------------------------------------
+build/
+dist/
+*.spec
+
+# OS junk ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE ----------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+
+# Private data — must never be committed --------------------------------
+# Live LLM extractions contain real names, dates, places from someone's
+# actual family memoir. They are intentionally outside this repo, but
+# defend in depth.
+live_*.json
+
+# Source memoirs themselves
+Memoir_*.doc
+Memoir_*.docx
+Memoir_*.txt
+~$*.doc*
+
+# Generated charts (contain real names by definition)
+Pedigree_*.png
+Pedigree_*.pdf
+LIVE_*.png
+LIVE_*.pdf
+E2E_*.png
+E2E_*.pdf
+test_andrew_*.png
+test_andrew_*.pdf
+test_johnfait_*.png
+test_johnfait_*.pdf

@@ -1,0 +1,234 @@
+{
+  "summary": "Fictional Smith family used as a test fixture. Six generations from John SMITH (~1780, England) to Michael Robert SMITH (b. 1980). Mirrors the prose conventions a memoir-style chapter would use (numbered children, ALL-CAPS maiden names, multiple marriages).",
+  "people": [
+    {
+      "id": "p_john1780",
+      "name": "John Smith",
+      "maiden_name": null,
+      "birth_year": "about 1780",
+      "birth_place": "Kent, England",
+      "death_year": "1840",
+      "death_place": "Kent, England",
+      "notes": "Wheelwright by trade"
+    },
+    {
+      "id": "p_anne_jones",
+      "name": "Anne JONES",
+      "maiden_name": "Jones",
+      "birth_year": "1782",
+      "birth_place": "Kent, England",
+      "death_year": "1855",
+      "death_place": "Kent, England",
+      "notes": null
+    },
+    {
+      "id": "p_thomas1820",
+      "name": "Thomas Smith",
+      "maiden_name": null,
+      "birth_year": "1820",
+      "birth_place": "Kent, England",
+      "death_year": "1895",
+      "death_place": "Lancaster, Pa.",
+      "notes": "Emigrated to the United States in 1848"
+    },
+    {
+      "id": "p_sarah_taylor",
+      "name": "Sarah TAYLOR",
+      "maiden_name": "Taylor",
+      "birth_year": "1825",
+      "birth_place": "Sussex, England",
+      "death_year": "1900",
+      "death_place": "Lancaster, Pa.",
+      "notes": null
+    },
+    {
+      "id": "p_william1822",
+      "name": "William Smith",
+      "maiden_name": null,
+      "birth_year": "1822",
+      "birth_place": "Kent, England",
+      "death_year": "1845",
+      "death_place": "Kent, England",
+      "notes": "Sibling of Thomas; died young"
+    },
+    {
+      "id": "p_henry1855",
+      "name": "Henry William Smith",
+      "maiden_name": null,
+      "birth_year": "1855",
+      "birth_place": "Lancaster, Pa.",
+      "death_year": "1930",
+      "death_place": "Pittsburgh, Pa.",
+      "notes": "Railroad clerk"
+    },
+    {
+      "id": "p_mary_baker",
+      "name": "Mary BAKER",
+      "maiden_name": "Baker",
+      "birth_year": "1858",
+      "birth_place": "Carlisle, Pa.",
+      "death_year": "1935",
+      "death_place": "Pittsburgh, Pa.",
+      "notes": null
+    },
+    {
+      "id": "p_elizabeth1857",
+      "name": "Elizabeth Smith",
+      "maiden_name": null,
+      "birth_year": "1857",
+      "birth_place": "Lancaster, Pa.",
+      "death_year": "1942",
+      "death_place": "Lancaster, Pa.",
+      "notes": "Sibling of Henry William"
+    },
+    {
+      "id": "p_charles1885",
+      "name": "Charles Edward Smith",
+      "maiden_name": null,
+      "birth_year": "1885",
+      "birth_place": "Pittsburgh, Pa.",
+      "death_year": "1960",
+      "death_place": "Cleveland, Ohio",
+      "notes": "Machinist"
+    },
+    {
+      "id": "p_eliza_green",
+      "name": "Eliza Mae GREEN",
+      "maiden_name": "Green",
+      "birth_year": "1890",
+      "birth_place": "Akron, Ohio",
+      "death_year": "1965",
+      "death_place": "Cleveland, Ohio",
+      "notes": null
+    },
+    {
+      "id": "p_george1920",
+      "name": "George Henry Smith",
+      "maiden_name": null,
+      "birth_year": "1920",
+      "birth_place": "Cleveland, Ohio",
+      "death_year": "1995",
+      "death_place": "Columbus, Ohio",
+      "notes": "U.S. Army WWII, Pacific theatre"
+    },
+    {
+      "id": "p_ruth_wilson",
+      "name": "Ruth Elaine WILSON",
+      "maiden_name": "Wilson",
+      "birth_year": "1922",
+      "birth_place": "Columbus, Ohio",
+      "death_year": "1990",
+      "death_place": "Columbus, Ohio",
+      "notes": "Schoolteacher"
+    },
+    {
+      "id": "p_evelyn1922",
+      "name": "Evelyn Smith",
+      "maiden_name": null,
+      "birth_year": "1922",
+      "birth_place": "Cleveland, Ohio",
+      "death_year": "2005",
+      "death_place": "Cleveland, Ohio",
+      "notes": "Sibling of George"
+    },
+    {
+      "id": "p_robert1950",
+      "name": "Robert James Smith",
+      "maiden_name": null,
+      "birth_year": "1950",
+      "birth_place": "Columbus, Ohio",
+      "death_year": null,
+      "death_place": null,
+      "notes": "Civil engineer"
+    },
+    {
+      "id": "p_linda_carter",
+      "name": "Linda Marie CARTER",
+      "maiden_name": "Carter",
+      "birth_year": "1952",
+      "birth_place": "Dayton, Ohio",
+      "death_year": null,
+      "death_place": null,
+      "notes": null
+    },
+    {
+      "id": "p_david_carter",
+      "name": "David Earl Carter",
+      "maiden_name": null,
+      "birth_year": "1925",
+      "birth_place": "Dayton, Ohio",
+      "death_year": "2000",
+      "death_place": "Dayton, Ohio",
+      "notes": "Linda's father"
+    },
+    {
+      "id": "p_doris_hill",
+      "name": "Doris HILL",
+      "maiden_name": "Hill",
+      "birth_year": "1928",
+      "birth_place": "Springfield, Ohio",
+      "death_year": "2010",
+      "death_place": "Dayton, Ohio",
+      "notes": "Linda's mother"
+    },
+    {
+      "id": "p_michael1980",
+      "name": "Michael Robert Smith",
+      "maiden_name": null,
+      "birth_year": "1980",
+      "birth_place": "Columbus, Ohio",
+      "death_year": null,
+      "death_place": null,
+      "notes": "Software engineer"
+    },
+    {
+      "id": "p_jennifer1983",
+      "name": "Jennifer Smith",
+      "maiden_name": null,
+      "birth_year": "1983",
+      "birth_place": "Columbus, Ohio",
+      "death_year": null,
+      "death_place": null,
+      "notes": "Sibling of Michael"
+    }
+  ],
+  "marriages": [
+    {"husband": "p_john1780", "wife": "p_anne_jones", "date": "1818", "place": "Kent, England"},
+    {"husband": "p_thomas1820", "wife": "p_sarah_taylor", "date": "1850", "place": "Lancaster, Pa."},
+    {"husband": "p_henry1855", "wife": "p_mary_baker", "date": "1880", "place": "Pittsburgh, Pa."},
+    {"husband": "p_charles1885", "wife": "p_eliza_green", "date": "1915", "place": "Cleveland, Ohio"},
+    {"husband": "p_george1920", "wife": "p_ruth_wilson", "date": "1948", "place": "Columbus, Ohio"},
+    {"husband": "p_robert1950", "wife": "p_linda_carter", "date": "1976", "place": "Columbus, Ohio"},
+    {"husband": "p_david_carter", "wife": "p_doris_hill", "date": "1950", "place": "Dayton, Ohio"}
+  ],
+  "parent_child": [
+    {"parent": "p_john1780", "child": "p_thomas1820"},
+    {"parent": "p_anne_jones", "child": "p_thomas1820"},
+    {"parent": "p_john1780", "child": "p_william1822"},
+    {"parent": "p_anne_jones", "child": "p_william1822"},
+
+    {"parent": "p_thomas1820", "child": "p_henry1855"},
+    {"parent": "p_sarah_taylor", "child": "p_henry1855"},
+    {"parent": "p_thomas1820", "child": "p_elizabeth1857"},
+    {"parent": "p_sarah_taylor", "child": "p_elizabeth1857"},
+
+    {"parent": "p_henry1855", "child": "p_charles1885"},
+    {"parent": "p_mary_baker", "child": "p_charles1885"},
+
+    {"parent": "p_charles1885", "child": "p_george1920"},
+    {"parent": "p_eliza_green", "child": "p_george1920"},
+    {"parent": "p_charles1885", "child": "p_evelyn1922"},
+    {"parent": "p_eliza_green", "child": "p_evelyn1922"},
+
+    {"parent": "p_george1920", "child": "p_robert1950"},
+    {"parent": "p_ruth_wilson", "child": "p_robert1950"},
+
+    {"parent": "p_david_carter", "child": "p_linda_carter"},
+    {"parent": "p_doris_hill", "child": "p_linda_carter"},
+
+    {"parent": "p_robert1950", "child": "p_michael1980"},
+    {"parent": "p_linda_carter", "child": "p_michael1980"},
+    {"parent": "p_robert1950", "child": "p_jennifer1983"},
+    {"parent": "p_linda_carter", "child": "p_jennifer1983"}
+  ]
+}
